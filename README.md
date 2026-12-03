@@ -17,4 +17,4 @@ Sessionization (Gold 2): Implemented a complex Sessionization algorithm using LA
 
 Running Totals (Gold 3): Calculated the rolling sum of withdrawals within each session using rowsBetween(Window.unboundedPreceding, Window.currentRow), ensuring proper partitioning by both acc_id and session_id.
 
-Production Delta MERGE: Wrote a robust upsert pipeline for Day 2 data. Utilized whenMatchedUpdateAll() and whenNotMatchedInsertAll() to automatically handle schema evolution, while explicitly excluding primary keys and audit columns from being overwritten.
+Production Delta MERGE: Wrote a robust upsert pipeline for Day 2 data. Utilized whenMatchedUpdate() and whenNotMatchedInsert()

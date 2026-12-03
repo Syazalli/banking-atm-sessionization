@@ -18,3 +18,8 @@ Sessionization (Gold 2): Implemented a complex Sessionization algorithm using LA
 Running Totals (Gold 3): Calculated the rolling sum of withdrawals within each session using rowsBetween(Window.unboundedPreceding, Window.currentRow), ensuring proper partitioning by both acc_id and session_id.
 
 Production Delta MERGE: Wrote a robust upsert pipeline for Day 2 data. Utilized whenMatchedUpdate() and whenNotMatchedInsert()
+
+🚀 How to Run
+1. Import the `.ipynb` notebook into your Databricks workspace.
+2. Ensure you are using a cluster with Delta Lake enabled.
+3. Run all cells sequentially to execute the Bronze, Silver, and Gold pipeline logic.
